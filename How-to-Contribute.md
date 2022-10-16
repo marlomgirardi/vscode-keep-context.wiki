@@ -5,10 +5,8 @@ After cloning and building the repo, check out the issues list. Issues labeled h
 
 ### Prerequisites
 
-- Node.JS (14 LTS)
-- NPM 6
-
-Note: It probably will work with older versions but these are the versions that I'm using now.
+- Node.JS (latest LTS)
+- NPM
 
 ```sh
 cd vscode-keep-context;
